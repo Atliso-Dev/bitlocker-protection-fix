@@ -1,3 +1,18 @@
+<#PSScriptInfo
+.VERSION 1.0.1
+.GUID a15b7269-c749-4e01-8686-82d380116302
+.AUTHOR Atliso
+.COMPANYNAME Atliso
+.COPYRIGHT (c) 2026 Atliso. MIT License.
+.TAGS BitLocker Intune Remediation Encryption Windows11
+.LICENSEURI https://github.com/Atliso-Dev/bitlocker-protection-fix/blob/main/LICENSE
+.PROJECTURI https://atliso.com/blog/bitlocker-waiting-for-activation-protection-off-fix
+.EXTERNALMODULEDEPENDENCIES
+.REQUIREDSCRIPTS
+.EXTERNALSCRIPTDEPENDENCIES
+.RELEASENOTES Script metadata for the PowerShell Gallery. No change to what the script does.
+#>
+
 <#
 .SYNOPSIS
     Atliso-BitLockerProtectionFix.ps1
